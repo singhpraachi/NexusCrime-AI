@@ -16,18 +16,18 @@ using density-based unsupervised machine learning.
 
 ## Features
 
-Interactive geospatial crime map  
-DBSCAN clustering visualization  
-Core points / Border points / Noise detection  
-Real-time parameter tuning  
-Dynamic epsilon & MinPts adjustment  
-Heatmap visualization  
-Cluster analytics sidebar  
-Silhouette Score evaluation  
-Adjusted Rand Index comparison  
-Dark-themed intelligence dashboard  
-Interactive Folium visualization  
-Streamlit frontend interface  
+1.Interactive geospatial crime map  
+2.DBSCAN clustering visualization  
+3.Core points / Border points / Noise detection  
+4.Real-time parameter tuning  
+5.Dynamic epsilon & MinPts adjustment  
+6.Heatmap visualization  
+7.Cluster analytics sidebar  
+8.Silhouette Score evaluation  
+9.Adjusted Rand Index comparison  
+10.Dark-themed intelligence dashboard  
+11.nteractive Folium visualization  
+12.Streamlit frontend interface  
 
 ---
 
